@@ -2,38 +2,51 @@
 
 # Hello 🌍, I'm Yousef M. Y. Al-Sabbah
 
-**Django Developer** specialized in **Django REST Framework (DRF)** | Expert in Scalable APIs, Redis Caching, and Asynchronous Task Queues  
+**Django Backend Engineer | ERP Systems Developer (Frappe/ERPNext & Odoo)**  
+Tech Chef at **MotionWay** ⚡ | Teaching Assistant & CS Lecturer at **Islamic University of Gaza** 🎓  
+Graduated with **GPA 4.0 (Class Rank: Excellent)**
 
-I build **robust and production-ready backend systems** using **Django & DRF**, with deep integration of:
+---
+
+## 👨‍💻 About Me
+
+- Specialized in **Django REST Framework (DRF)** for building **secure, scalable APIs**.  
+- **ERP Systems Developer** with hands-on expertise in **Frappe/ERPNext & Odoo customization**.  
+- Passionate about **clean architecture**, **testing**, and **asynchronous programming**.  
+- Balancing work as a **Tech Chef @ MotionWay**, and **Teaching Assistant / CS Lecturer @ IUG**.  
+
+I build **production-ready backend systems** with deep integration of:
 
 - ⚙️ **Redis** for caching and performance optimization  
 - ⏱️ **Celery** for background and scheduled tasks  
 - 🐘 **PostgreSQL** for reliable, advanced relational data modeling  
-- 🔍 **Intelligent search algorithms** like trigram similarity and stemming for flexible, accurate data retrieval  
-
-I focus on **clean architecture**, automated **testing**, and **async programming** where needed to deliver secure, scalable APIs for modern applications.
+- 🔍 **Intelligent search algorithms** (trigram similarity, stemming, ranking) for flexible & accurate data retrieval  
+- 📊 **ERP custom apps & workflows** (Frappe/ERPNext & Odoo)  
 
 ---
 
 ### 🔭 Current Work
-- Developing production-ready APIs with **Django REST Framework**.
-- Designing async tasks and background jobs with **Celery + Redis**.
-- Building Telegram bots backed by Django APIs using **Aiogram** and **aiohttp**.
-- Integrating search features using **trigram algorithms**, **stemming**, and intelligent filtering.
+- Developing production-ready APIs with **Django REST Framework**.  
+- Customizing and implementing **ERP solutions** (Frappe/ERPNext & Odoo).  
+- Designing async tasks and background jobs with **Celery + Redis**.  
+- Building Telegram bots backed by Django APIs using **Aiogram** and **aiohttp**.  
+- Integrating advanced search features into PostgreSQL-powered apps.  
 
 ### 🌱 Currently Learning
-- Mastering advanced **Redis** patterns for caching and task queues.
-- Optimizing **PostgreSQL** queries and performance for large-scale data.
-- Improving app security and **automated testing** coverage (unit, integration, and stress testing).
+- Mastering advanced **Redis** caching and task queue patterns.  
+- Optimizing **PostgreSQL queries** for large-scale data.  
+- Enhancing **ERPNext/Odoo modules** with automation and integrations.  
+- Improving app security and automated testing coverage (unit, integration, stress).  
 
 ### 💬 Ask Me About
 - **Django / DRF**: Custom permissions, viewsets, serializers, throttling, and versioning  
+- **ERP Systems**: Frappe framework, ERPNext modules, Odoo customization  
 - **Async Python**: asyncio, aiohttp, Aiogram bots  
 - **DevOps**: Docker, GitHub Actions, RabbitMQ  
-- **Advanced Search**: PostgreSQL full-text, trigram similarity, search ranking
+- **Advanced Search**: PostgreSQL full-text, trigram similarity, search ranking  
 
 ### ⚡ Fun Fact
-- I treat **testing** as the most exciting part of building backend services 🚀
+- I treat **testing** as the most exciting part of building backend services 🚀  
 
 ---
 
@@ -45,7 +58,7 @@ I focus on **clean architecture**, automated **testing**, and **async programmin
   - 👥 Team Members: Yousef M. Y. Al-Sabbah *(Team Leader)*, Ahmad Al-Khatib, Yahya Al-Sharafa  
   - 🧑‍🏫 Supervised by Dr. Ashraf Younis Mughari  
   - 📅 Date: April 24, 2025  
-  - 📎 [University Article (Arabic)](https://www.iugaza.edu.ps/p31834/)
+  - 📎 [University Article (Arabic)](https://www.iugaza.edu.ps/p31834/)  
 
 ---
 
@@ -84,6 +97,10 @@ I focus on **clean architecture**, automated **testing**, and **async programmin
         <td><img height="40" src="https://skillicons.dev/icons?i=python,django,fastapi,celery,redis,nginx"/></td>
     </tr>
     <tr>
+        <td style="font-weight: bold; padding-right: 10px;">ERP Systems:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=frappe,odoo"/></td>
+    </tr>
+    <tr>
         <td style="font-weight: bold; padding-right: 10px;">Async Programming:</td>
         <td><img height="40" src="https://skillicons.dev/icons?i=python,js"/></td>
     </tr>
@@ -101,8 +118,7 @@ I focus on **clean architecture**, automated **testing**, and **async programmin
     </tr>
 </table>
 
-
 ---
 
 **[Yousef M. Y. Al-Sabbah](https://github.com/Yosef-AlSabbah)**  
-_Date: 20/06/2025_
+_Date: 27/08/2025_  
