@@ -2,13 +2,11 @@
 
 # Yousef Al Sabbah
 
-### Deputy Team Leader @ OdooTec · Founder of Sudoo.sh
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=800&color=714B67&center=true&vCenter=true&width=520&lines=Odoo+implementations+for+Saudi+Arabia+and+the+GCC;Building+Sudoo.sh%2C+a+self-hosted+platform+for+Odoo;Python+%C2%B7+Django+%C2%B7+PostgreSQL+%C2%B7+Docker" alt="Typing intro" /></a>
+### Deputy Team Leader @ OdooTec · Senior Odoo Developer
 
 <p>
-  <a href="https://sudoo.sh"><img src="https://img.shields.io/badge/Sudoo.sh-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Sudoo.sh" /></a>
   <a href="https://www.linkedin.com/in/yosef-alsabbah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:itzyousefalsabbah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -18,12 +16,12 @@
 ### About me
 
 I lead Odoo development at **OdooTec**, an Odoo Gold Partner in Saudi Arabia, delivering ERP implementations for companies across the GCC.
-I'm also the founder of **[Sudoo.sh](https://sudoo.sh)**, and I teach Computer Networks and Operating Systems labs at the Islamic University of Gaza.
+I have 5+ years of software development behind me, from Python and Django backends to ERP delivery and team leadership.
 
 - 🏢 **Deputy Team Leader @ OdooTec** – planning, code review and delivery standards for Odoo projects
-- 🚀 **Founder @ Sudoo.sh** – a self-hosted platform for running Odoo, with one instance per Git branch, stages, teams, backups and multiple servers
 - 🤖 **AI Transformation Supervisor @ Motion Way** – bringing AI tools into engineering and business workflows
-- 🎓 **Teaching Assistant @ Islamic University of Gaza** – labs and the competitive programming team
+- 🎓 **Teaching Assistant @ Islamic University of Gaza** – Computer Networks and Operating Systems labs, and the competitive programming team
+- 🛠️ **Founder @ [Sudoo.sh](https://sudoo.sh)** – my own product, a self-hosted platform for running Odoo
 
 ### Tech stack
 
@@ -39,7 +37,6 @@ I'm also the founder of **[Sudoo.sh](https://sudoo.sh)**, and I teach Computer N
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
 ### Highlights
