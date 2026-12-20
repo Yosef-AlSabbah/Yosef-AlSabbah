@@ -1,50 +1,49 @@
-# Hi, I'm Yousef Al Sabbah
+<div align="center">
 
-**Founder of [Sudoo.sh](https://sudoo.sh) · Deputy Team Leader at OdooTec · AI Transformation Supervisor at Motion Way**
+# Yousef Al Sabbah
 
-ERP engineer with 5+ years of software development, specializing in **Odoo**, **ERPNext** and **Django**.
-I lead an Odoo development team at an Odoo Gold Partner in Saudi Arabia, build my own product, Sudoo.sh,
-and teach Computer Networks and Operating Systems labs at the Islamic University of Gaza.
+### Deputy Team Leader @ OdooTec · Founder of Sudoo.sh
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=800&color=714B67&center=true&vCenter=true&width=520&lines=Odoo+implementations+for+Saudi+Arabia+and+the+GCC;Building+Sudoo.sh%2C+a+self-hosted+platform+for+Odoo;Python+%C2%B7+Django+%C2%B7+PostgreSQL+%C2%B7+Docker" alt="Typing intro" /></a>
+
+<p>
+  <a href="https://sudoo.sh"><img src="https://img.shields.io/badge/Sudoo.sh-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Sudoo.sh" /></a>
+  <a href="https://www.linkedin.com/in/yosef-alsabbah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+</div>
 
 ---
 
-## What I'm working on
+### About me
 
-- **[Sudoo.sh](https://sudoo.sh)** – a self-hosted platform for running Odoo: one instance per Git branch,
-  staging and production stages, teams, backups and multiple servers, managed from one panel.
-- **OdooTec** – leading Odoo implementations for clients across Saudi Arabia and the GCC: custom modules,
-  HR and recruitment, accounting, inventory and integrations.
-- **Motion Way** – guiding the company's adoption of AI tools across engineering and business workflows.
+I lead Odoo development at **OdooTec**, an Odoo Gold Partner in Saudi Arabia, delivering ERP implementations for companies across the GCC.
+I'm also the founder of **[Sudoo.sh](https://sudoo.sh)**, and I teach Computer Networks and Operating Systems labs at the Islamic University of Gaza.
 
-## Featured work
+- 🏢 **Deputy Team Leader @ OdooTec** – planning, code review and delivery standards for Odoo projects
+- 🚀 **Founder @ Sudoo.sh** – a self-hosted platform for running Odoo, with one instance per Git branch, stages, teams, backups and multiple servers
+- 🤖 **AI Transformation Supervisor @ Motion Way** – bringing AI tools into engineering and business workflows
+- 🎓 **Teaching Assistant @ Islamic University of Gaza** – labs and the competitive programming team
 
-| Project | What it is |
-|---|---|
-| [drf-standardized-responses](https://github.com/Yosef-AlSabbah/drf-standardized-responses) | Consistent API responses, pagination and error handling for Django REST Framework |
-| [Django-REST-Production-Starter-Kit](https://github.com/Yosef-AlSabbah/Django-REST-Production-Starter-Kit) | Production-ready DRF starter with Docker, Celery, Redis, PostgreSQL, Nginx and JWT |
-| [odoo-deferred-revenue-expense](https://github.com/Yosef-AlSabbah/odoo-deferred-revenue-expense) | Deferred revenue and expense boards brought back to Odoo 18 and 19 Enterprise |
-| [Docker-ERPNext-Cookbook](https://github.com/Yosef-AlSabbah/Docker-ERPNext-Cookbook) | Practical fixes for running ERPNext on Docker: SSL, bench config, OAuth callbacks |
-| [Django-eCommerce-API](https://github.com/Yosef-AlSabbah/Django-eCommerce-API-with-Redis-JWT-Celery-Smart-Search) | Scalable e-commerce API with JWT, Redis caching, Celery and smart search |
-| [Aiogram Telegram Bot](https://github.com/Yosef-AlSabbah/Aiogram-Telegram-Bot-for-Async-Django-eCommerce-Platform) | Async Telegram bot for browsing products and tracking orders on a Django backend |
-
-## Tech stack
-
-**ERP:** Odoo, ERPNext
-**Backend:** Python, Django, Django REST Framework, aiogram, asyncio, Celery, REST APIs
-**Data:** PostgreSQL, MariaDB, Redis
-**DevOps:** Docker, GitHub Actions, Nginx, Linux
-**AI:** Claude Code, Model Context Protocol, AI-assisted development
+### Tech stack
 
 <p>
-  <img height="36" src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,githubactions,nginx,linux,git" alt="Tech icons" />
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="aiogram" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
-## Achievements
+### Highlights
 
-- **1st in Gaza, 4th in Palestine** at Hebron CodeJam 2025 (40+ university teams), as team leader for the Islamic University of Gaza
-- **ACPC 2025** qualifier; now supervising the university team that qualified for ACPC 2026
-- **B.Sc. Information Technology**, graduated 1st in class with a 4.0 GPA
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/yosef-alsabbah/) · [Sudoo.sh](https://sudoo.sh)
+- 🥇 **1st in Gaza, 4th in Palestine** at Hebron CodeJam 2025 (40+ university teams), as team leader
+- 🏆 **ACPC 2025** qualifier; now supervising the university team that qualified for ACPC 2026
+- 🎓 **B.Sc. Information Technology**, graduated 1st in class with a 4.0 GPA
